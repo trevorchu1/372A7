@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!--  
+Name: Trevor Church
+Date: 10/31/2024
+CSC 372
+
+This is the main HTML file for the Jokebook application. 
+The application allows users to view random jokes, browse joke categories,
+ search for jokes by category, and add new jokes.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jokebook</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <h1>Jokebook</h1>
+
+  <section id="random" class="panel"></section>
+
+  <div class="controls">
+    <button id="showCategories">Show Categories</button>
+  </div>
+  <ul id="categories"></ul>
+
+  <div class="controls" id="searchRow">
+    <input type="text" id="searchCategory" placeholder="Category (e.g., funnyJoke)" />
+    <input type="number" id="limitInput" min="1" placeholder="Limit (optional)" />
+    <button id="searchBtn">Show jokes</button>
+  </div>
+
+  <ul id="jokes"></ul>
+
+  <h3>Add New Joke</h3>
+  <form id="addJokeForm" class="form">
+    <input name="category" placeholder="Category" required />
+    <input name="setup" placeholder="Setup" required />
+    <input name="delivery" placeholder="Delivery" required />
+    <button type="submit">Add</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
